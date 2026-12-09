@@ -1,4 +1,4 @@
-# Build Manifest / ChunkV3 Utilties
+# Build Manifest / ChunkV3 Utilities
 
 This repository is a collection of various python scripts for working with [Build Manifests](https://docs.unrealengine.com/4.27/en-US/SharingAndReleasing/Patching/ChunkDownloader/) 
 and the older [ChunkV3](https://docs.unrealengine.com/4.26/en-US/API/Plugins/HTTPChunkInstaller/) systems.
